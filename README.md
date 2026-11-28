@@ -39,6 +39,7 @@
 | [frontend-accessible-components](https://github.com/AhmadElAmeer/frontend-accessible-components) | JavaScript | Tabs, a modal dialog and a combobox built to the WAI-ARIA patterns, tested with 15,000 random key presses against reference models · [live demo](https://ahmadelameer.github.io/frontend-accessible-components/) |
 | [backend-auth-service](https://github.com/AhmadElAmeer/backend-auth-service) | Python · Flask · SQLite | An authentication service with scrypt hashing, CSRF-protected sessions, race-free login throttling, password resets and TOTP 2FA, tested with attack simulations and 38 planted security bugs |
 | [automata-regex-engine](https://github.com/AhmadElAmeer/automata-regex-engine) | Python | A regex engine built from automata theory (Thompson NFA, subset construction, Hopcroft minimisation), checked against Python's re and immune to catastrophic backtracking |
+| [systems-cpu-scheduler-sim](https://github.com/AhmadElAmeer/systems-cpu-scheduler-sim) | C++ | A CPU-scheduling simulator (FCFS, SJF, SRTF, RR, priority, MLFQ) with I/O and context-switch cost, checked against an independent oracle; shows how MLFQ can be gamed and how the fix works |
 
 Every project has automated tests that run on GitHub Actions, and a README with real measured results.
 
