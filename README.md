@@ -40,6 +40,7 @@
 | [backend-auth-service](https://github.com/AhmadElAmeer/backend-auth-service) | Python · Flask · SQLite | An authentication service with scrypt hashing, CSRF-protected sessions, race-free login throttling, password resets and TOTP 2FA, tested with attack simulations and 38 planted security bugs |
 | [automata-regex-engine](https://github.com/AhmadElAmeer/automata-regex-engine) | Python | A regex engine built from automata theory (Thompson NFA, subset construction, Hopcroft minimisation), checked against Python's re and immune to catastrophic backtracking |
 | [systems-cpu-scheduler-sim](https://github.com/AhmadElAmeer/systems-cpu-scheduler-sim) | C++ | A CPU-scheduling simulator (FCFS, SJF, SRTF, RR, priority, MLFQ) with I/O and context-switch cost, checked against an independent oracle; shows how MLFQ can be gamed and how the fix works |
+| [ml-recommender-evaluation](https://github.com/AhmadElAmeer/ml-recommender-evaluation) | Python | Six recommenders (kNN, EASE, iALS, BPR) on MovieLens-1M and Pinterest, scored with the sampled and the full-ranking protocol; shows the popular sampled metric can pick the wrong winner |
 
 Every project has automated tests that run on GitHub Actions, and a README with real measured results.
 
